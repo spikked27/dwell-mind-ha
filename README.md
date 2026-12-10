@@ -1,5 +1,9 @@
 # DwellMind HA
 
+<img src="web/icon.png" alt="DwellMind HA logo" width="96">
+
+[Install](#install) · [Capabilities](#current-capabilities) · [Architecture](docs/ARCHITECTURE.md)
+
 Local room observation and experimental learning for Home Assistant. Home Assistant is the configuration interface; Unraid is the workhorse. No add-on, cloud inference, GPU or LLM is required.
 
 ## Install
